@@ -49,6 +49,6 @@ window.BERKAN_CONFIG = {
     // Ссылка на видео выступления (YouTube / RuTube / VK Видео / Google Drive)
     // или путь к локальному файлу видео, например "assets/media/sber-kontrol-pitch.mp4"
     videoUrl: "",
-    videoEmbedFile: "",
+    videoEmbedFile: "assets/media/sber-kontrol-pitch.mp4",
   },
 };
