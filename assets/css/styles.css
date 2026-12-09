@@ -592,6 +592,10 @@ h3 {
   background-size: 32px 32px;
 }
 
+.portrait-placeholder[hidden] {
+  display: none;
+}
+
 .portrait-placeholder__top {
   display: flex;
   justify-content: space-between;
