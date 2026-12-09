@@ -32,7 +32,7 @@ window.BERKAN_CONFIG = {
     // Путь к подписанной PDF-справке о практическом и проектном опыте
     // Например: "assets/media/academy-top-certificate.pdf"
     pdfUrl: "",
-    issueDate: "", // Например: "15.09.2026"
+    issueDate: "15 Декабря", // Например: "15.09.2026"
     signerName: "Александр Нечаев",
     signerRole: "Руководитель филиала Академии TOP (Тенистая, 8Б)",
   },
