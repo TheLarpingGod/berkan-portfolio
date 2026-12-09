@@ -352,10 +352,10 @@
 
         <div class="doc-panel reveal">
           <div class="doc-panel__meta">
-            <span class="pill pill--emerald" data-cert-status>Ожидает загрузки подписанного PDF</span>
+            <span class="pill pill--emerald" data-cert-status>Документ готовится</span>
             <h3>Справка о практическом и проектном опыте</h3>
             <p class="muted" style="margin: 0; font-size: 14.5px;">
-              Подписанный документ добавляется после получения оригинала. Поддельная подпись или печать на сайте не формируются.
+              Подписанный документ будет опубликован после получения оригинала.
             </p>
 
             <div class="meta-table">
@@ -373,7 +373,7 @@
               </div>
               <div class="meta-table__row">
                 <span class="meta-table__key">Дата выдачи</span>
-                <span class="meta-table__val" data-cert-date>Указать после получения справки</span>
+                <span class="meta-table__val" data-cert-date>Ожидается</span>
               </div>
             </div>
 
@@ -381,22 +381,15 @@
               <a class="btn btn--primary btn--sm is-disabled" data-cert-download aria-disabled="true">
                 Скачать PDF-справку
               </a>
-              <label class="btn btn--secondary btn--sm file-upload-label">
-                <span>Предпросмотр локального PDF</span>
-                <input type="file" accept="application/pdf" data-cert-local-input hidden>
-              </label>
             </div>
           </div>
 
           <div class="doc-panel__viewer" data-cert-viewer>
             <div class="doc-placeholder">
-              <span class="eyebrow">Плейсхолдер документа</span>
-              <h3>Здесь будет отображён встроенный просмотр подписанной справки (PDF)</h3>
+              <span class="eyebrow">Документ</span>
+              <h3>Справка о практическом и проектном опыте</h3>
               <p class="muted" style="margin: 0; font-size: 14.5px;">
-                После получения подписанного PDF-документа поместите его в <code>assets/media/academy-top-certificate.pdf</code> и укажите путь и дату выдачи в <code>assets/js/site-config.js</code> — документ автоматически откроется во встроенном окне просмотра и станет доступен для скачивания.
-              </p>
-              <p class="muted" style="margin: 0; font-size: 13.5px;">
-                Для проверки перед публикацией можно временно выбрать локальный PDF через кнопку «Предпросмотр локального PDF» слева.
+                Подписанный PDF-документ будет размещён здесь после получения оригинала от руководителя филиала.
               </p>
             </div>
           </div>

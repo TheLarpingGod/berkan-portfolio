@@ -49,7 +49,7 @@
         valueEl.classList.remove("is-placeholder");
       } else {
         el.removeAttribute("href");
-        valueEl.textContent = "[добавить актуальную ссылку Telegram в site-config.js]";
+        valueEl.textContent = "Telegram не указан";
         valueEl.classList.add("is-placeholder");
       }
     });
@@ -63,7 +63,7 @@
         valueEl.classList.remove("is-placeholder");
       } else {
         el.removeAttribute("href");
-        valueEl.textContent = "[добавить актуальный email в site-config.js]";
+        valueEl.textContent = "Email не указан";
         valueEl.classList.add("is-placeholder");
       }
     });
@@ -107,7 +107,7 @@
         downloadBtn.removeAttribute("href");
       }
       if (statusBadge) {
-        statusBadge.textContent = "Ожидает загрузки подписанного PDF";
+        statusBadge.textContent = "Документ готовится";
       }
       return;
     }
@@ -141,7 +141,7 @@
     if (dateEl) {
       dateEl.textContent = cert.issueDate && cert.issueDate.trim()
         ? cert.issueDate.trim()
-        : "Указать после получения справки";
+        : "Ожидается";
     }
     if (signerEl) {
       signerEl.textContent = cert.signerName || "Александр Нечаев";
