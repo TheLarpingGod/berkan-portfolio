@@ -17,7 +17,7 @@ window.BERKAN_CONFIG = {
 
   contacts: {
     telegramUrl: "", // Например: "https://t.me/username"
-    telegramLabel: "", // Например: "@username"
+    telegramLabel: "@Bercan52",
     email: "", // Например: "berkan@example.com"
   },
 
