@@ -75,23 +75,32 @@
     const placeholderEl = document.querySelector("[data-portrait-placeholder]");
     if (!imgEl || !placeholderEl) return;
 
+    const showPortrait = () => {
+      imgEl.classList.add("is-loaded");
+      placeholderEl.hidden = true;
+      placeholderEl.style.display = "none";
+    };
+
+    const showPlaceholder = () => {
+      imgEl.classList.remove("is-loaded");
+      placeholderEl.hidden = false;
+      placeholderEl.style.display = "";
+    };
+
     const src = resolvePath(portraitCfg.src);
     if (!src) {
-      placeholderEl.hidden = false;
-      imgEl.classList.remove("is-loaded");
+      showPlaceholder();
       return;
     }
 
     imgEl.alt = portraitCfg.alt || "Беркан — портрет";
-    imgEl.onload = () => {
-      imgEl.classList.add("is-loaded");
-      placeholderEl.hidden = true;
-    };
-    imgEl.onerror = () => {
-      imgEl.classList.remove("is-loaded");
-      placeholderEl.hidden = false;
-    };
+    imgEl.onload = showPortrait;
+    imgEl.onerror = showPlaceholder;
     imgEl.src = src;
+
+    if (imgEl.complete && imgEl.naturalWidth > 0) {
+      showPortrait();
+    }
   }
 
   function renderCertificatePdf(pdfSrc, isLocalPreview) {
