@@ -24,7 +24,7 @@ window.BERKAN_CONFIG = {
   portrait: {
     // Положите оригинальный портрет в бордовой футболке в assets/media/portrait.jpg
     // и укажите путь: "assets/media/portrait.jpg"
-    src: "",
+    src: "assets/media/portrait.jpg",
     alt: "Беркан — оригинальный портрет",
   },
 
