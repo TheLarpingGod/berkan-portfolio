@@ -12,13 +12,13 @@
 window.BERKAN_CONFIG = {
   candidate: {
     firstName: "Беркан",
-    lastName: "", // Например: "Иванов". Если пусто, отображается "[Фамилия]"
+    lastName: "Арчаков",
   },
 
   contacts: {
-    telegramUrl: "", // Например: "https://t.me/username"
+    telegramUrl: "https://t.me/Bercan52",
     telegramLabel: "@Bercan52",
-    email: "", // Например: "berkan@example.com"
+    email: "arcakovberkan@gmail.com",
   },
 
   portrait: {
